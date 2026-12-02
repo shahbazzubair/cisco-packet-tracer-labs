@@ -7,6 +7,7 @@ A collection of network designs I have built in **Cisco Packet Tracer** to pract
 | Lab | Description |
 |---|---|
 | [Campus Network](campus-network/) | Multi-floor campus network: dual-ISP edge with a Sophos firewall, Catalyst 3650 core, fibre backbone uplinks, central server farm (Domain Controller + CCTV NVRs), WLC-3504 controller-based wireless with multiple SSIDs, and separate HOD / Admin / Faculty office segments. |
+| [Multi-Site Network](multi-site-network/) | Two LAN sites interconnected through routers (PT8200), with VLAN segmentation and Telnet remote management enabled on all Catalyst 3650 switches — full end-to-end connectivity, every PC and switch pingable across both sites. |
 
 ## Skills Demonstrated
 
